@@ -1,3 +1,5 @@
-Welcome to the maxima-client wiki!
+Welcome to the Climaxima wiki.
 
-An experimental AppImage release can be downloaded here: https://loke.keybase.pub/climaxima-x86_64.AppImage
+Appimage releases can be found in a separate repository here: https://github.com/lokedhs/docker-maxima-client/releases
+
+file:///home/elias/prog/flathub/screenshot.png
